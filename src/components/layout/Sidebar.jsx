@@ -76,6 +76,12 @@ const Sidebar = ({ isMobileMenuOpen, setIsMobileMenuOpen }) => {
             ))}
           </div>
         </div>
+
+        <div className="p-4 border-t border-slate-800 text-center mt-auto">
+          <p className="text-[10px] text-slate-500/70 font-medium tracking-wide uppercase">
+            Developed by hisam
+          </p>
+        </div>
       </aside>
     </>
   );
